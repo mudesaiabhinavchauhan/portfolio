@@ -1,0 +1,12 @@
+.footer {
+  background: #111111;
+  text-align: center;
+  padding: 28px 32px;
+  font-size: 13px;
+  color: #888;
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.footer-name {
+  color: var(--cyan);
+}
